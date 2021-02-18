@@ -1,6 +1,6 @@
 ## API
-> [GET /api/v1/stations/{station_id}](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#정류장-상세성보) 정류장 상세정보   
-> [GET /api/v1/buses/{bus_id}](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#버스-상세성보) 버스 상세정보   
+> [GET /api/v1/stations/{station_id}](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#%EC%A0%95%EB%A5%98%EC%9E%A5-%EC%83%81%EC%84%B8%EC%A0%95%EB%B3%B4) 정류장 상세정보   
+> [GET /api/v1/buses/{bus_id}](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#버스-상세정보) 버스 상세정보   
 > [GET api/v1/stations](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#정류장만-검색) 정류장만 검색   
 > [GET /api/v1/find](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#통합-검색) 통합 검색    
 > [GET /api/v1/findpath](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#길찾기) 길찾기   
