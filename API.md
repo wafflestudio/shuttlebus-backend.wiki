@@ -50,7 +50,7 @@
       ```
       {   
         "errorcode": 10001,   
-        "message": "Station does not exist"   
+        "message": "Invalid station id"   
       }
       ```
 - **Sample Call**:
@@ -111,7 +111,7 @@
       ```
       {   
         "errorcode": 20001,   
-        "message": "Bus does not exist"   
+        "message": "Invalid bus id"   
       }
       ```
 - **Sample Call**:
@@ -233,7 +233,54 @@
       }
       ```
 - **Error Response**   
-  None   
+    - station이 존재하지 않는 경우   
+      **Code:** 400   
+      **Content**
+      ```
+      {   
+        "errorcode": 10001,   
+        "message": "invalid station id"   
+      }
+      ```
+    - 출발지와 목적지가 같은 경우   
+      **Code:** 400   
+      **Content**
+      ```
+      {   
+        "errorcode": 10002,   
+        "message": "Same station chosen"   
+      }
+      ```
 - **Sample Call**:
 - **Notes**:
 ## 피드백
+- **URL**  
+
+  /api/v1/feedback
+
+- **Method**  
+
+  `POST`
+
+- **URL Params**
+  
+  None
+
+- **Data Params**
+
+  **Required**:
+
+  `type=[String]`  // 피드백 타입 (기능/디자인/운영)  
+  `content=[String]`   
+
+- **Success Response**
+    - **Code:** 200   
+      **Content**
+      ```
+      {
+      }
+      ```
+- **Error Response**   
+  None
+- **Sample Call**:
+- **Notes**:
