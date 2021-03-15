@@ -144,6 +144,8 @@
           {
             "id": String  // station id
             "name": String  // station name
+            "to": String  // 방면
+            "dir": Int  // 1:시계, 2: 반시계, 3: 등산, 4: 하산
           },
           ...
         ]
@@ -181,6 +183,8 @@
           {
             "id": String  // station id
             "name": String  // station name
+            "to": String  // 방면
+            "dir": Int  // 1:시계, 2: 반시계, 3: 등산, 4: 하산
           },
           ...
         ]
