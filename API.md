@@ -127,13 +127,13 @@
 
 - **URL Params**
 
-  None
+  **Required**:
+
+  `?query={string}`
 
 - **Data Params**
   
-  **Required**:
-
-  `query=[string]`
+  None
 
 - **Success Response**
     - **Code:** 200   
@@ -165,14 +165,14 @@
   `GET`
 
 - **URL Params**
-
-  None
-
-- **Data Params**
   
   **Required**:
 
-  `query=[string]`
+  `?query={string}`
+
+- **Data Params**
+
+  None
 
 - **Success Response**
     - **Code:** 200   
