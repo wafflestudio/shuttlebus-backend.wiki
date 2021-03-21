@@ -36,8 +36,7 @@
             "id": String  // Bus id,
             "name": String  // Bus name,
             "is_shuttle": Bool  // 셔틀버스면 true 아니면 false,
-            "arrival_time": Int  // 몇 분 후 도착(없으면 None),
-            "before_stops": Int  // 몇 정거장 전(없으면 None)
+            "arrival_time": String  // 몇 분 후 도착[몇 정거장 전], 없으면 None
           },
           ...buses
         ](없으면 빈 list)
@@ -80,12 +79,9 @@
         "id": String  // Bus id,
         "name": String  // Bus name,
         "is_shuttle": Bool  // 셔틀버스면 true 아니면 false,
-        "departure_station": String  // 출발지,
-        "arrival_station": String  // 도착지,
         "allocation": Int  // 배차간격(분 단위),
         "first_bus": Time(%H:%M)  // 첫차 시간 ex. 6:00,
         "last_bus": Time(%H:%M)  // 막차 시간 ex. 23:50,
-        "turnning_point_idx": int  // 회차지 idx(없으면 None),
         "stations": [  // 정류장 list
           {
             "idx": int  // 정류장들 인덱싱(출발지는 0, 1씩 증가)
@@ -94,10 +90,10 @@
           },
           ...
         ]
-        "operating_bus": [  // 운행중인 버스 list
+        "operating_buses": [  // 운행중인 버스 list
           {
-            "idx": int  // 운행 버스가 있는 정류장 idx값(8이면 버스는 8과 9사이에 있음),
-            "top": int  // 전 정거장에서 얼마나 떨어져있는지 나타냄
+            "station_id": int  // 해당 버스가 곧 도착할 정류장 id
+            "arriving_at": String  // 해당 버스가 곧 도착할 정류장 이름
             "plateNo": String  // 버스 번호판(셔틀버스는 None),
           },
           ...
@@ -201,7 +197,7 @@
   None   
 - **Sample Call**:
 - **Notes**:
-## 길찾기
+## 길찾기 (v1에서는 포함하지 않음.)
 - **URL**  
 
   /api/v1/findpath
