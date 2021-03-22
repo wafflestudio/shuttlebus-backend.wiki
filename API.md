@@ -4,7 +4,7 @@
 > [GET api/v1/stations](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#정류장만-검색) 정류장만 검색   
 > [GET /api/v1/find](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#통합-검색) 통합 검색    
 > [GET /api/v1/findpath](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#길찾기) 길찾기   
-> [GET /api/v1/feedback](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#피드백) 피드백   
+> [POST /api/v1/feedback](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#피드백) 피드백   
 ***
 ## 정류장 상세정보
 - **URL**  
@@ -270,7 +270,6 @@
 
   **Required**:
 
-  `type=[String]`  // 피드백 타입 (기능/디자인/운영)  
   `content=[String]`   
 
 - **Success Response**
@@ -278,9 +277,10 @@
       **Content**
       ```
       {
+            "content": "샤틀버스 좋아요~!"
       }
       ```
 - **Error Response**   
   None
 - **Sample Call**:
-- **Notes**:
+- **Notes**: index를 제목으로, feedback을 내용으로 자동으로 메일이 보내지도록 설정.
