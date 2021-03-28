@@ -30,13 +30,14 @@
       {
         "id": String  // Station id,
         "name": String  // Station name,
-        "direction": String  // 어디 방면,
+        "direction_rep": String  // 어디 방면(대표 하나만),
         "buses": [
           {
             "id": String  // Bus id,
             "name": String  // Bus name,
             "is_shuttle": Bool  // 셔틀버스면 true 아니면 false,
             "arrival_time": String  // 몇 분 후 도착[몇 정거장 전], 없으면 None
+            "direction": String // 노선 별 다음 정거장
           },
           ...buses
         ](없으면 빈 list)
