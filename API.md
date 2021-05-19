@@ -141,8 +141,8 @@
           {
             "id": String  // station id
             "name": String  // station name
-            "to": String  // 방면
-            "dir": Int  // 1:시계, 2: 반시계, 3: 등산, 4: 하산
+            "to": String  // 방면 (다음 정류장)
+            "type": Int  // 1:시계, 2: 반대, 3: 편도
           },
           ...
         ]
@@ -182,7 +182,7 @@
           {
             "id": String  // station id
             "name": String  // station name
-            "to": String  // 방면
+            "to": String  // 방면 (다음 정류장)
             "type": Int  // 1:시계, 2: 반대, 3: 편도
           },
           ...
