@@ -165,7 +165,9 @@
   
   **Required**:
 
-  `?query={string}`
+  태그 없을 때: `?query={string}`  
+  or   
+  태그 있을 때:`?query={string}&tag={string}`  // tag는 하나만 있을 수 있음
 
 - **Data Params**
 
@@ -181,7 +183,7 @@
             "id": String  // station id
             "name": String  // station name
             "to": String  // 방면
-            "dir": Int  // 1:시계, 2: 반시계, 3: 등산, 4: 하산
+            "type": Int  // 1:시계, 2: 반대, 3: 편도
           },
           ...
         ]
@@ -189,6 +191,7 @@
           {
             "id": String  // bus id
             "name": String  // bus name
+            "type": Int  // 1: 시내, 2: 셔틀, 3: 마을, 4: 야간
           },
           ...
         ]
