@@ -126,7 +126,7 @@
 
   **Required**:
 
-  `?query={string}`
+  `?query={string}`  // query가 없어 null이면 모든 정류장을 response
 
 - **Data Params**
   
@@ -165,7 +165,7 @@
   
   **Required**:
 
-  태그 없을 때: `?query={string}`  
+  태그 없을 때: `?query={string}`  // query가 없어 null이면 모든 정류장과 버스를 response
   or   
   태그 있을 때:`?query={string}&tag={string}`  // tag는 하나만 있을 수 있음
 
