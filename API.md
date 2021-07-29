@@ -31,6 +31,8 @@
         "id": String  // Station id,
         "name": String  // Station name,
         "direction_rep": String  // 어디 방면(대표 하나만),
+        "longitude": Float  // 경도 WGS 84 기준,
+        "latitude": Float  // 위도 WGS 84 기준,
         "buses": [
           {
             "id": String  // Bus id,
