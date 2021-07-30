@@ -81,6 +81,7 @@
       {
         "id": String  // Bus id,
         "name": String  // Bus name,
+        "range": String // 시점 종점(sep=",") ex. 낙성대역,제2공학관
         "is_shuttle": Bool  // 셔틀버스면 true 아니면 false,
         "allocation": Int  // 배차간격(분 단위),
         "first_bus": Time(%H:%M)  // 첫차 시간 ex. 6:00,
