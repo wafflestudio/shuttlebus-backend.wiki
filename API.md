@@ -1,6 +1,7 @@
 ## API
 > [GET /api/v1/stations/{station_id}](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#정류장-상세정보) 정류장 상세정보   
 > [GET /api/v1/buses/{bus_id}](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#버스-상세정보) 버스 상세정보   
+> [GET /api/v1/shuttlebuses/{bus_id}](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#셔틀버스-상세정보) 셔틀버스 상세정보   
 > [GET api/v1/stations](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#정류장만-검색) 정류장만 검색   
 > [GET /api/v1/find](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#통합-검색) 통합 검색    
 > [GET /api/v1/findpath](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#길찾기) 길찾기   
@@ -106,6 +107,57 @@
       ```
 - **Error Response**   
     - bus가 존재하지 않는 경우   
+      **Code:** 400   
+      **Content**
+      ```
+      {   
+        "errorcode": 20001,   
+        "message": "Invalid bus id"   
+      }
+      ```
+- **Sample Call**:
+- **Notes**: 
+## 셔틀버스 상세정보
+- **URL**  
+
+  /api/v1/shuttlebuses/{bus_id}
+
+- **Method**  
+
+  `GET`
+
+- **URL Params**
+
+  None
+
+- **Data Params**
+  
+  None
+
+- **Success Response**
+    - **Code:** 200   
+      **Content**
+      ```
+      {
+        "id": String  // Bus id,
+        "name": String  // Bus name,
+        "range": String // 운행 구간
+        "is_shuttle": Bool  // 셔틀버스면 true 아니면 false,
+        "operating_section": String  // 운행 구간
+        "time_required": String  // 소요 시간
+        "dispatch_interval": String  // 배차 간격
+        "stations": [  // 정류장 list
+          {
+            "idx": int  // 정류장들 인덱싱(출발지는 0, 1씩 증가)
+            "id": String  // Station id,
+            "name": String  // Station name,
+          },
+          ...
+        ]
+      }
+      ```
+- **Error Response**   
+    - 해당 id의 버스가 존재하지 않는 경우   
       **Code:** 400   
       **Content**
       ```
