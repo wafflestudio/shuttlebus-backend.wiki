@@ -139,13 +139,18 @@
       **Content**
       ```
       {
-        "id": String  // Bus id,
-        "name": String  // Bus name,
-        "range": String // 운행 구간
-        "is_shuttle": Bool  // 셔틀버스면 true 아니면 false,
+        "id": String  // Bus id
+        "name": String  // Bus name
+        "is_shuttle": Bool  // 셔틀버스면 true 아니면 false
         "operating_section": String  // 운행 구간
-        "time_required": String  // 소요 시간
-        "dispatch_interval": String  // 배차 간격
+        "time_required": String  // 소요 시간 (정/역순환 셔틀의 경우 NULL)
+        "dispatch_interval": [  // 배차 간격
+          {
+            "time": String  // 기간 (07:00 ~ 08:50)
+            "interval": String  // 배차 (5분 간격)
+          },
+          ...
+        ]
         "stations": [  // 정류장 list
           {
             "idx": int  // 정류장들 인덱싱(출발지는 0, 1씩 증가)
