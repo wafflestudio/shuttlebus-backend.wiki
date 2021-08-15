@@ -39,7 +39,7 @@
             "id": String  // Bus id,
             "name": String  // Bus name,
             "is_shuttle": Bool  // 셔틀버스면 true 아니면 false,
-            "arrival_time": String  // 몇 분 후 도착[몇 정거장 전], 없으면 None
+            "arrival_time": String  // 몇 분 후 도착[몇 정거장 전], 없으면 ""
             "direction": String // 노선 별 다음 정거장
           },
           ...buses
@@ -186,7 +186,9 @@
 
   **Required**:
 
-  `?query={string}`  // query가 없어 null이면 모든 정류장을 response
+  태그 없을 때: `?query={string}`  // query가 없어 null이면 모든 정류장 response
+  or   
+  태그 있을 때:`?query={string}&tag={string}`  // tag는 하나만 있을 수 있음
 
 - **Data Params**
   
