@@ -5,7 +5,9 @@
 > [GET api/v1/stations](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#정류장만-검색) 정류장만 검색   
 > [GET /api/v1/find](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#통합-검색) 통합 검색    
 > [GET /api/v1/findpath](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#길찾기) 길찾기   
+> [GET /api/v1/stationlist](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#정류장리스트) 정류장리스트
 > [POST /api/v1/feedback](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#피드백) 피드백   
+
 ***
 ## 정류장 상세정보
 - **URL**  
@@ -350,3 +352,44 @@
   None
 - **Sample Call**:
 - **Notes**: index를 제목으로, feedback을 내용으로 자동으로 메일이 보내지도록 설정.
+
+## 정류장리스트
+- **URL**  
+
+  /api/v1/stationlist/
+
+- **Method**  
+
+  `GET`
+
+- **URL Params**
+
+  **Required**:
+  
+  None
+
+- **Data Params**
+  
+  None
+
+- **Success Response**
+    - **Code:** 200   
+      **Content**
+      ```
+      [
+         {"direction_rep": "버스 방향",
+          "name": "정류장 이름",
+          "id": "정류장 ars-id"
+          "latitude": "위도",
+          "longitude": "경도"
+         },
+        ...
+         {
+          ...
+         }          
+      ]
+      ```
+- **Error Response**   
+  None   
+- **Sample Call**:
+- **Notes**:
