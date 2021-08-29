@@ -5,7 +5,7 @@
 > [GET api/v1/stations](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#정류장만-검색) 정류장만 검색   
 > [GET /api/v1/find](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#통합-검색) 통합 검색    
 > [GET /api/v1/findpath](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#길찾기) 길찾기   
-> [GET /api/v1/stationlist](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#정류장리스트) 정류장리스트
+> [GET /api/v1/stationlist](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#정류장리스트) 정류장리스트   
 > [POST /api/v1/feedback](https://github.com/wafflestudio/shuttlebus-backend/wiki/API#피드백) 피드백   
 
 ***
